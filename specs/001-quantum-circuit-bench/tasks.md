@@ -1,7 +1,7 @@
-﻿# Tasks
+# Tasks
 
-- [ ] Implement deterministic benchmark corpus and matrix.
-- [ ] Add layout-aware semantic verification and controls.
-- [ ] Export and inspect the measured report.
-- [ ] Document measurement assumptions and reproduce results.
-- [ ] Validate from the locked environment with CI commands.
+- [x] Implement deterministic benchmark corpus and matrix.
+- [x] Add layout-aware semantic verification and controls.
+- [x] Export and inspect the measured report.
+- [x] Document measurement assumptions and reproduce results.
+- [x] Validate from the locked environment with CI commands.

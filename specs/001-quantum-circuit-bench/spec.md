@@ -1,4 +1,4 @@
-﻿# Feature specification
+# Feature specification
 
 ## User story
 

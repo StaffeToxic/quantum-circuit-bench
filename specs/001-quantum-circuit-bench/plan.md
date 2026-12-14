@@ -1,4 +1,4 @@
-﻿# Implementation plan
+# Implementation plan
 
 1. Define the corpus and generate bidirectional linear and complete coupling maps sized to each input. Use Qiskit native RZ, SX, X and CX.
 2. Transpile with constant inputs and fixed seeds, gather metrics, and compare logical operators with layout correction. Compute per-sample median time over repeated compilations.

@@ -1,4 +1,4 @@
-﻿# Quantum Circuit Bench Constitution
+# Quantum Circuit Bench Constitution
 
 ## Reproducible experiments
 
