@@ -28,3 +28,7 @@ The semantic check compares complete operators with [Qiskit's layout-aware conve
 In the [committed run](examples/sample-run/benchmark.csv), the median line-topology circuit depth fell from **16 to 11** and its median two-qubit gate count fell from **13.5 to 5** between levels 0 and 2. Median compile time rose from **2.38 ms to 5.04 ms**. For the star entangler on the line at seed 11, level 2 used fewer two-qubit gates than level 1 (6 vs. 10), with greater depth (25 vs. 22). The best setting can depend on which metric matters.
 
 The sample used Qiskit 2.6.3 and Python 3.13.5 on Windows 11 with an AMD Ryzen 7 8845HS. Timing varies with the machine and background load. These small, unitary workloads use idealized connectivity. Results describe the compiler's output and CPU runtime for this corpus. The full-operator check grows exponentially with qubit count, which motivates the five-qubit limit.
+
+## License and citation
+
+Released under the [MIT License](LICENSE). To cite this project, use [CITATION.cff](CITATION.cff).
