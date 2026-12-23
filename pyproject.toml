@@ -3,6 +3,8 @@ name = "quantum-circuit-bench"
 version = "0.1.0"
 description = "Reproducible Qiskit transpiler comparisons on small unitary circuits"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.12,<3.15"
 dependencies = [
     "matplotlib>=3.10,<4",
