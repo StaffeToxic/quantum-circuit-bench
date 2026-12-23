@@ -1,5 +1,10 @@
 # Quantum Circuit Bench
 
+[![CI](https://github.com/StaffeToxic/quantum-circuit-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/StaffeToxic/quantum-circuit-bench/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+**Which Qiskit optimization level should you use, and does it keep your circuit correct?**
+
 Compare Qiskit's four optimization levels on two synthetic device topologies. The CLI writes a CSV and a chart after checking that each reported configuration preserves its input's logical operation.
 
 ![Benchmark medians by optimization level for linear and fully connected devices. On the line, two-qubit counts fall from 13.5 to 5. Compilation time rises on both topologies.](examples/sample-run/benchmark.png)
@@ -28,6 +33,10 @@ The semantic check compares complete operators with [Qiskit's layout-aware conve
 In the [committed run](examples/sample-run/benchmark.csv), the median line-topology circuit depth fell from **16 to 11** and its median two-qubit gate count fell from **13.5 to 5** between levels 0 and 2. Median compile time rose from **2.38 ms to 5.04 ms**. For the star entangler on the line at seed 11, level 2 used fewer two-qubit gates than level 1 (6 vs. 10), with greater depth (25 vs. 22). The best setting can depend on which metric matters.
 
 The sample used Qiskit 2.6.3 and Python 3.13.5 on Windows 11 with an AMD Ryzen 7 8845HS. Timing varies with the machine and background load. These small, unitary workloads use idealized connectivity. Results describe the compiler's output and CPU runtime for this corpus. The full-operator check grows exponentially with qubit count, which motivates the five-qubit limit.
+
+## Support and contributing
+
+This is a small research project with one maintainer. Questions and bug reports are welcome as [issues](https://github.com/StaffeToxic/quantum-circuit-bench/issues), answered on a best-effort basis. To add a circuit or topology, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License and citation
 
